@@ -191,3 +191,4 @@ async def chat_api(message: str = Query(...)):
     return {
         "reply": f"LootLens AI: Analyzing your query regarding '{message}'. I suggest checking the 'Pros and Cons' section and comparing the Flipkart vs Amazon prices before making a final decision."
     }
+# Triggering Render Final Deployment Update
